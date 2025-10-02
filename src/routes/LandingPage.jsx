@@ -40,7 +40,6 @@ export default function LandingPage() {
     <div className="home-container">
       <h1 className="home-title">Welcome to Telemedicine</h1>
       <p className="home-subtitle">Book an appointment with a doctor online.</p>
-
       <div className="doctors-grid">
         {doctors.map((doc, index) => (
           <div className="doctor-card" key={index}>
@@ -53,8 +52,8 @@ export default function LandingPage() {
           </div>
         ))}
       </div>
-
-      <Link to="/dashboard" className="home-button">Login Page</Link>
+      <Link to="/doctor-login" className="home-button">Doctor Login</Link><br />
+      <Link to="/patient-login" className="home-button">patient Login</Link>
     </div>
   );
 }
